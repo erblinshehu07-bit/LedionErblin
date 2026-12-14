@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photo gallery of L'Hotelpz in Prizren: rooms, bathrooms, terrace, balcony, bar and breakfast.">
+    <title>Gallery | L'Hotelpz Prizren</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Karla:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">L'Hotel<span>pz</span></a>
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rooms.html">Rooms</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="booking.html" class="btn btn-primary nav-cta">Book a stay</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+                <h1>A look around the hotel</h1>
+                <p>Rooms, terrace, bar and breakfast. Choose a category, then click a photo to see it larger.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+
+                <div class="filter-bar" role="group" aria-label="Filter photos">
+                    <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button class="filter-btn" type="button" data-filter="exterior" aria-pressed="false">Exterior</button>
+                    <button class="filter-btn" type="button" data-filter="rooms" aria-pressed="false">Rooms</button>
+                    <button class="filter-btn" type="button" data-filter="bathrooms" aria-pressed="false">Bathrooms</button>
+                    <button class="filter-btn" type="button" data-filter="terrace" aria-pressed="false">Terrace &amp; balcony</button>
+                    <button class="filter-btn" type="button" data-filter="bar" aria-pressed="false">Bar &amp; breakfast</button>
+                </div>
+
+                <ul class="gallery-list">
+                    <li class="gallery-item" data-category="exterior">
+                        <button type="button"><img src="images/gallery/exterior-1.svg" alt="Hotel exterior"><span class="gallery-caption">Hotel exterior</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="exterior">
+                        <button type="button"><img src="images/gallery/exterior-2.svg" alt="Outdoor seating area"><span class="gallery-caption">Outdoor seating area</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="rooms">
+                        <button type="button"><img src="images/gallery/room-1.svg" alt="Twin room with two single beds"><span class="gallery-caption">Twin room</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="rooms">
+                        <button type="button"><img src="images/gallery/room-2.svg" alt="Room with a city view"><span class="gallery-caption">Room with city view</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="rooms">
+                        <button type="button"><img src="images/gallery/room-3.svg" alt="Room with a work desk"><span class="gallery-caption">Work desk</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="bathrooms">
+                        <button type="button"><img src="images/gallery/bathroom-1.svg" alt="Private bathroom with walk-in shower"><span class="gallery-caption">Private bathroom</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="terrace">
+                        <button type="button"><img src="images/gallery/terrace-1.svg" alt="Hotel terrace"><span class="gallery-caption">Terrace</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="terrace">
+                        <button type="button"><img src="images/gallery/balcony-1.svg" alt="Balcony with a mountain view"><span class="gallery-caption">Balcony</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="bar">
+                        <button type="button"><img src="images/gallery/bar-1.svg" alt="Hotel bar"><span class="gallery-caption">Hotel bar</span></button>
+                    </li>
+                    <li class="gallery-item" data-category="bar">
+                        <button type="button"><img src="images/gallery/breakfast-1.svg" alt="Breakfast at the hotel"><span class="gallery-caption">Breakfast</span></button>
+                    </li>
+                </ul>
+
+            </div>
+        </section>
+
+    
+        <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+            <button class="lightbox-btn lightbox-close" id="lightboxClose" type="button" aria-label="Close">&#10005;</button>
+            <button class="lightbox-btn lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous photo">&#8592;</button>
+            <img id="lightboxImage" src="images/gallery/exterior-1.svg" alt="">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+            <button class="lightbox-btn lightbox-next" id="lightboxNext" type="button" aria-label="Next photo">&#8594;</button>
+        </div>
+
+    </main>
